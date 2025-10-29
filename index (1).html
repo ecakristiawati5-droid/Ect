@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  
+</body>
+
+</html><!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Makanan Khas Sunda</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🍃 Toko Makanan Khas Sunda</h1>
+    <nav>
+      <button onclick="showPage('dashboard')">Dashboard</button>
+      <button onclick="showPage('cart')">Keranjang</button>
+    </nav>
+  </header>
+
+  <!-- Halaman Dashboard -->
+  <main id="dashboard" class="page active">
+    <h2>Daftar Makanan Khas Sunda</h2>
+    <div id="menuList" class="menu-container"></div>
+  </main>
+
+  <!-- Halaman Keranjang -->
+  <main id="cart" class="page">
+    <h2>🛒 Keranjang Belanja</h2>
+    <div id="cartItems"></div>
+    <div id="cartTotal"></div>
+    <button id="checkoutBtn">Lanjut ke Transaksi</button>
+  </main>
+
+  <footer>
+    <p>© 2025 Toko Makanan Khas Sunda - Lezat & Tradisional</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
